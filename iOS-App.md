@@ -1,1 +1,1 @@
-The![](~/Desktop/screen.png)
+![](file:///Users/snowblack/Desktop/screen.png)
