@@ -1,6 +1,8 @@
 ## Sensors
 Two LM35 are used to measure the temperature, one inside and one outside the building. LM35 is an inexpensive temperature sensor produced by Texas Instruments. It is able to measure the temperature in the range of [-55, 150] C°. The sensor takes a 5V as an input and outputs a voltage proportional to the observed temperature.
 
+![](http://imgur.com/6uMmMiw)
+
 ## Ethernet Shield
 
 An Ethernet Shield has been used to provide internet connection and, therefore, to make possible saving data on a cloud infrastructure. The Ethernet library allows to use the Ethernet Shield. The library allows to open and to connect to a socket. It doesn't provide more functionalities than _open_, _read_, _write_ C functions
