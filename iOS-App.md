@@ -1,4 +1,4 @@
-* ## Intro
+## Intro
 
 The iOS app (along with the Apple Watch companion app) is a quick mean of monitoring how outside temperature affects in-house temperature, and allows the user to strategically set up their heating by providing statistics and temperature forecasts.
 
