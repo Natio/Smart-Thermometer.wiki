@@ -38,6 +38,6 @@ In order to provide the user with the best-fitting experience, the app ships wit
 * Notifications
     * Push Notifications (_Enabled_, _Disabled_) *
 
-![Smarter-Thermometer_Pref](http://i.imgur.com/mMVnBXi.png?2)
+![Smarter-Thermometer_Pref](http://i.imgur.com/mMVnBXi.png?3)
 
 *Push Notifications are not yet enabled on the Parse backend due to certificate requirements.
