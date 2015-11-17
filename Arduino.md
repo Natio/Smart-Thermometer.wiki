@@ -6,7 +6,7 @@ Two LM35 are used to measure the temperature, one inside and one outside the bui
 ## Ethernet Shield
 
 An Ethernet Shield has been used to provide internet connection and, therefore, to make possible saving data on a cloud infrastructure. The Ethernet library allows to use the Ethernet Shield. The library allows to open and to connect to a socket. It doesn't provide more functionalities than _open_, _read_, _write_ C functions
-
+![Ethernet Shileld](http://i.imgur.com/AIb6ic5.jpg?1)
 ## Code 
 A big constraint for Arduino sketch (that's how Arduino's programs are called) is memory, code is limited to 35KB (Flash), stack and data memory is limited to 2KB (SRAM). Therefore is crucial to reduce memory footprint. 
 
