@@ -20,7 +20,7 @@ If the user wants to refresh the data to the latest updates, a **Refresh** butto
 Furthermore, data related to the current weather in the city the house is in is displayed accessing [OpenWeatherMap APIs](http://openweathermap.org/).
 
 ## Forecast
-OpenWeatherMap is also used to estimate the temperature in the house in 24 hours. Given the collected inside-outside temperature pairs, at a given hour, and looking at the foreseen temperature outside in 24 hours, the system can estimate the in-house temperature, so that the user can apply adjustments to the heating accordingly.
+OpenWeatherMap is also used to estimate the temperature in the house in 24 hours. Given the collected inside-outside temperature pairs on the Parse backend, confronting the mean difference between inside and outside temperatures and looking at the foreseen temperature outside in 24 hours, the system can estimate the in-house temperature, so that the user can apply adjustments to the heating accordingly.
 
 ## Temperature Graphs
 
