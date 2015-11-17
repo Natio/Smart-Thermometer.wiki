@@ -1,4 +1,4 @@
-## Intro
+* ## Intro
 
 The iOS app (along with the Apple Watch companion app) is a quick mean of monitoring how outside temperature affects in-house temperature, and allows the user to strategically set up their heating by providing statistics and temperature forecasts.
 
@@ -33,9 +33,9 @@ The user can select the timeframe of the statistics, i.e.:
 ## User Preferences
 In order to provide the user with the best-fitting experience, the app ships with Settings, which include:
 * Appearance
-** Preferred Time Window (_Daily_, _Weekly_, _Monthly_)
-** Measure Unit (_Celsius_, _Fahrenheit_)
+    * Preferred Time Window (_Daily_, _Weekly_, _Monthly_)
+    * Measure Unit (_Celsius_, _Fahrenheit_)
 * Notifications
-** Push Notifications (_Enabled_, _Disabled_) *
+    * Push Notifications (_Enabled_, _Disabled_) *
 
 *Push Notifications are not yet enabled on the Parse backend.
