@@ -1,7 +1,7 @@
 ## Sensors
 Two LM35 are used to measure the temperature, one inside and one outside the building. LM35 is an inexpensive temperature sensor produced by Texas Instruments. It is able to measure the temperature in the range of [-55, 150] C°. The sensor takes a 5V as an input and outputs a voltage proportional to the observed temperature.
 
-<img src0"http://i.imgur.com/6uMmMiw.jpg?1">
+![Outdoor Thermometer](http://i.imgur.com/6uMmMiw.jpg?2 "Outdoor thermometer and its cover")
 
 ## Ethernet Shield
 
