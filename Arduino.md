@@ -1,7 +1,7 @@
 ## Sensors
 Two LM35 are used to measure the temperature, one inside and one outside the building. LM35 is an inexpensive temperature sensor produced by Texas Instruments. It is able to measure the temperature in the range of [-55, 150] C°. The sensor takes a 5V as an input and outputs a voltage proportional to the observed temperature.
 
-![](http://i.imgur.com/6uMmMiw.jpg?1)
+<img src0"http://i.imgur.com/6uMmMiw.jpg?1">
 
 ## Ethernet Shield
 
@@ -27,4 +27,3 @@ Every time _loop_ is called temperatures are read from the two sensors and store
 Data are sent to the server every five seconds (thanks to a timer). 
 
 Temperature data is not directly sent to Parse.com, because of the limited computing power of the Arduino board that is not able to do HTTPS, but it is sent to a "proxy" web server (hosted on IBM Bluemix) that forwards the data to Parse.com
-
