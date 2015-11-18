@@ -1,6 +1,6 @@
 ## Intro
 
-The iOS app (along with the Apple Watch companion app) is a quick mean of monitoring how outside temperature affects in-house temperature, and allows the user to strategically set up their heating by providing statistics and temperature forecasts.
+The iOS app is a quick mean of monitoring how outside temperature affects in-house temperature, and allows the user to strategically set up their heating by providing statistics and temperature forecasts.
 
 ![Smarter-Thermometer_iOS](http://i.imgur.com/yKqEEwh.png?2)
 
@@ -41,3 +41,7 @@ In order to provide the user with the best-fitting experience, the app ships wit
 ![Smarter-Thermometer_Pref](http://i.imgur.com/mMVnBXi.png?3)
 
 *Push Notifications are not yet enabled on the Parse backend due to certificate requirements.
+
+## Apple Watch app
+
+To fully take advantage of this system on the go, an Apple Watch app has been developed, which anytime of the day shows the current inside/outside temperature by connecting to the Parse backend.
