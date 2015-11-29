@@ -13,6 +13,6 @@ As for the iOS version, the forecast relies on OpenWeatherMap API.
 
 You can find the chart library used for this version of the app at the following link: https://github.com/PhilJay/MPAndroidChart
 
-<img src="https://scontent-ams2-1.xx.fbcdn.net/hphotos-xft1/v/t35.0-12/12325755_1100743643270038_1206296625_o.jpg?oh=3614b53718e7bd67ab42e43a6d368642&oe=565CEE0B" width="128">
-<img src="https://scontent-ams2-1.xx.fbcdn.net/hphotos-xpa1/v/t35.0-12/12315052_1100743573270045_1097754471_o.jpg?oh=0fcbd3f336fb6b92207dde2441bde5c8&oe=565DFF10" width="128">
-<img src="https://scontent-ams2-1.xx.fbcdn.net/hphotos-xaf1/v/t35.0-12/12333664_1100743646603371_336159890_o.jpg?oh=fe7ad399c8b48de739c3ac1c3732dfa4&oe=565D35F5" width="128">
+<img src="https://scontent-ams2-1.xx.fbcdn.net/hphotos-xft1/v/t35.0-12/12325755_1100743643270038_1206296625_o.jpg?oh=3614b53718e7bd67ab42e43a6d368642&oe=565CEE0B" width="256">
+<img src="https://scontent-ams2-1.xx.fbcdn.net/hphotos-xpa1/v/t35.0-12/12315052_1100743573270045_1097754471_o.jpg?oh=0fcbd3f336fb6b92207dde2441bde5c8&oe=565DFF10" width="256">
+<img src="https://scontent-ams2-1.xx.fbcdn.net/hphotos-xaf1/v/t35.0-12/12333664_1100743646603371_336159890_o.jpg?oh=fe7ad399c8b48de739c3ac1c3732dfa4&oe=565D35F5" width="256">
