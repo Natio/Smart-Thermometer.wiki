@@ -2,7 +2,6 @@
 The Android app features mostly the same functionalities as its iOS counterpart plus a few welcome additions.
 
 The most notable difference is how the UI is structured.
-
 It is divided in 3 screens (screenshots below):
 * Chart
 * Settings
