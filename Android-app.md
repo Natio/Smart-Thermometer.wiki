@@ -9,6 +9,8 @@ The Settings screen allows you to change the location of your sensors. This is n
 
 The Statistics screen shows min and max temperatures experienced during the day both inside and outside. Moreover, you can see the expected temperature outside in 24 hours. Based on that we compute as well the one expected inside.
 
+In order to refresh data, you can swipe down in both Chart and Statistics screens.
+
 As for the iOS version, the forecast relies on OpenWeatherMap API.
 
 You can find the chart library used for this version of the app at the following link: https://github.com/PhilJay/MPAndroidChart
