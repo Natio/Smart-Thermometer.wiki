@@ -18,7 +18,7 @@ Smart Thermometer uses three arduino libraries
 The first library is included in the standard library and allows to connect the Arduino board to the internet.
 CircularArray is a library we wrote to store a given amount of measurement and not to waste memory. Thermometer library is an helper library to read data form the LM35 sensor.
 
-Arduino programs are build using two main function _setup_ and _loop_. The first one has to be used to  setup all the components and the latter has to be used to perform operation. 
+Arduino programs are built using two main function _setup_ and _loop_. The first one has to be used to  setup all the components and the latter has to be used to perform operation. 
 
 - In the _setup_ function Serial port and Ethernet library are initialized. CircularArray and Thermometer classes are statically allocated.
 
