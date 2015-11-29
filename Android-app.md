@@ -1,7 +1,10 @@
 # Overview
 The Android app features mostly the same functionalities as its iOS counterpart plus a few welcome additions.
 
-It is divided in 3 screens (screenshots below) namely Chart, Settings and Statistics.
+The most notable differences is that it is divided in 3 screens (screenshots below)
+* Chart
+* Settings
+* Statistics
 
 In the Chart screen you can see how temperature changed throughout the day both inside and outside your home.
 
