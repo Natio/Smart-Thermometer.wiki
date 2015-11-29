@@ -1,3 +1,4 @@
+# Overview
 The Android app features the same functionalities as its iOS counterpart plus a few welcome additions.
 
 It is divided in 3 screens (screenshots below) namely Chart, Settings and Statistics.
